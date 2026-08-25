@@ -1,0 +1,352 @@
+/* =====================================================
+   CAPACITACIONES
+===================================================== */
+
+.capacitaciones-hero {
+    min-height: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0d4a2d;
+    color: white;
+    text-align: center;
+}
+
+.capacitaciones-hero-content {
+    width: 90%;
+    max-width: 700px;
+    padding: 30px 20px;
+}
+
+.capacitaciones-label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.2px;
+}
+
+.capacitaciones-hero h1 {
+    margin: 0 auto 10px;
+    color: white;
+    font-size: 32px;
+    line-height: 1.2;
+}
+
+.capacitaciones-hero p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* =====================================================
+   CONTENIDO
+===================================================== */
+
+.capacitaciones-main {
+    background: #f4f7f5;
+    padding: 25px 0 55px;
+}
+
+.capacitaciones-container {
+    width: 90%;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+
+/* =====================================================
+   FILTROS
+===================================================== */
+
+.capacitaciones-filtros {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 30px;
+}
+
+.filtro {
+    padding: 8px 14px;
+    background: white;
+    border: 1px solid #dfe6e2;
+    border-radius: 4px;
+    color: #555;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.filtro:hover,
+.filtro.active {
+    background: #1B5E3B;
+    border-color: #1B5E3B;
+    color: white;
+}
+
+
+/* =====================================================
+   ENCABEZADO
+===================================================== */
+
+.capacitaciones-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.capacitaciones-heading h2 {
+    margin: 0 0 6px;
+    color: #173D2A;
+    font-size: 24px;
+}
+
+.capacitaciones-heading p {
+    margin: 0;
+    color: #777;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.programas-activos {
+    padding: 8px 12px;
+    background: #e4f0e9;
+    border-radius: 15px;
+    color: #1B5E3B;
+    font-size: 11px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+
+/* =====================================================
+   GRID DE PROGRAMAS
+===================================================== */
+
+.programas-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px 20px;
+}
+
+.programa-card {
+    overflow: hidden;
+    background: white;
+    border: 1px solid #e0e7e3;
+    border-radius: 7px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.programa-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =====================================================
+   IMAGEN
+===================================================== */
+
+.programa-imagen {
+    width: 100%;
+    height: 150px;
+    overflow: hidden;
+    background: #dce8e1;
+}
+
+.programa-imagen img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+
+/* =====================================================
+   CONTENIDO DE TARJETA
+===================================================== */
+
+.programa-contenido {
+    padding: 15px;
+}
+
+.programa-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 9px;
+}
+
+.categoria,
+.modalidad {
+    display: inline-block;
+    padding: 4px 7px;
+    border-radius: 3px;
+    font-size: 9px;
+    font-weight: bold;
+}
+
+.categoria {
+    background: #e7f1eb;
+    color: #1B5E3B;
+}
+
+.modalidad.online {
+    background: #e8f1f8;
+    color: #28729e;
+}
+
+.modalidad.presencial {
+    background: #fce8e8;
+    color: #b44343;
+}
+
+.programa-contenido h3 {
+    min-height: 45px;
+    margin: 0 0 10px;
+    color: #173D2A;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+
+/* =====================================================
+   INFORMACIÓN DEL PROGRAMA
+===================================================== */
+
+.programa-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 13px;
+    color: #777;
+    font-size: 10px;
+    line-height: 1.4;
+}
+
+
+/* =====================================================
+   BOTONES
+===================================================== */
+
+.programa-acciones {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.btn-inscribirse,
+.btn-detalles {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 32px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.btn-inscribirse {
+    flex: 1;
+    background: #1B5E3B;
+    color: white;
+}
+
+.btn-inscribirse:hover {
+    background: #14482d;
+}
+
+.btn-detalles {
+    padding: 0 12px;
+    border: 1px solid #1B5E3B;
+    color: #1B5E3B;
+}
+
+.btn-detalles:hover {
+    background: #1B5E3B;
+    color: white;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 950px) {
+    .programas-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .capacitaciones-hero {
+        min-height: 220px;
+    }
+
+    .capacitaciones-hero h1 {
+        font-size: 27px;
+    }
+
+    .capacitaciones-hero p {
+        font-size: 12px;
+    }
+
+    .capacitaciones-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .capacitaciones-heading h2 {
+        font-size: 22px;
+    }
+
+    .programas-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .programa-imagen {
+        height: 190px;
+    }
+}
+
+@media (max-width: 450px) {
+    .capacitaciones-container {
+        width: 86%;
+    }
+
+    .capacitaciones-hero-content {
+        width: 86%;
+    }
+
+    .capacitaciones-hero h1 {
+        font-size: 24px;
+    }
+
+    .capacitaciones-heading h2 {
+        font-size: 20px;
+    }
+
+    .programa-imagen {
+        height: 170px;
+    }
+
+    .programa-contenido h3 {
+        min-height: auto;
+        font-size: 14px;
+    }
+
+    .programa-info {
+        font-size: 9px;
+    }
+}

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>COPSICORO - Inicio</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link rel="stylesheet"
+      href="{{ url_for('static', filename='css/inicio.css') }}">
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         ENCABEZADO
+    ========================== -->
+
+    {% include 'navbar.html' %}
+    
+
+
+    <!-- =========================
+         HERO
+    ========================== -->
+
+    <!-- =========================
+     SLIDER PRINCIPAL
+========================== -->
+
+<section class="inicio-slider">
+
+    <div class="slider-container">
+
+        <!-- SLIDE 1 -->
+
+        <div class="slide active">
+
+            <img src="{{ url_for('static', filename='slider-1.jpg') }}"
+                 alt="COPSICOR">
+
+            <div class="slide-overlay"></div>
+
+            <div class="slide-content">
+
+                <span class="slide-label">
+                    COLEGIO DE PSICÓLOGOS DE EL ORO
+                </span>
+
+                <h1>
+                    Bienvenidos a COPSICORO
+                </h1>
+
+                <p>
+                    Comprometidos con el bienestar y la salud mental
+                    de nuestra comunidad.
+                </p>
+
+                <a href="/nosotros" class="slide-button">
+                    Conócenos
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- SLIDE 2 -->
+
+        <div class="slide">
+
+            <img src="{{ url_for('static', filename='slider-2.jpg') }}"
+                 alt="Capacitaciones COPSICOR">
+
+            <div class="slide-overlay"></div>
+
+            <div class="slide-content">
+
+                <span class="slide-label">
+                    FORMACIÓN PROFESIONAL
+                </span>
+
+                <h1>
+                    Capacitaciones y Educación Continua
+                </h1>
+
+                <p>
+                    Fortalece tus conocimientos mediante nuestros
+                    programas de formación profesional.
+                </p>
+
+                <a href="/capacitaciones" class="slide-button">
+                    Ver capacitaciones
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- SLIDE 3 -->
+
+        <div class="slide">
+
+            <img src="{{ url_for('static', filename='slider-3.jpg') }}"
+                 alt="Noticias y eventos COPSICOR">
+
+            <div class="slide-overlay"></div>
+
+            <div class="slide-content">
+
+                <span class="slide-label">
+                    INFORMACIÓN Y ACTIVIDADES
+                </span>
+
+                <h1>
+                    Noticias y Eventos
+                </h1>
+
+                <p>
+                    Conoce nuestras actividades, eventos y novedades
+                    del Colegio de Psicólogos de El Oro.
+                </p>
+
+                <a href="/noticias-eventos" class="slide-button">
+                    Ver noticias y eventos
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- FLECHAS -->
+
+        <button class="slider-arrow slider-prev" type="button">
+            &#10094;
+        </button>
+
+        <button class="slider-arrow slider-next" type="button">
+            &#10095;
+        </button>
+
+
+        <!-- INDICADORES -->
+
+        <div class="slider-dots">
+
+            <button class="slider-dot active"
+                    type="button"
+                    aria-label="Ir al slide 1">
+            </button>
+
+            <button class="slider-dot"
+                    type="button"
+                    aria-label="Ir al slide 2">
+            </button>
+
+            <button class="slider-dot"
+                    type="button"
+                    aria-label="Ir al slide 3">
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <!-- =========================
+         CONTENIDO
+    ========================== -->
+
+    <section class="contenido">
+
+        <h2>
+            Accesos rápidos
+        </h2>
+
+
+        <div class="tarjetas">
+
+
+            <div class="tarjeta">
+
+                <h3>
+                    Quiénes somos
+                </h3>
+
+                <p>
+                    Conoce información institucional
+                    del Colegio de Psicólogos de El Oro.
+                </p>
+
+            </div>
+
+
+            <div class="tarjeta">
+
+                <h3>
+                    Próximos eventos
+                </h3>
+
+                <p>
+                    Consulta las actividades y eventos
+                    organizados por la institución.
+                </p>
+
+            </div>
+
+
+            <div class="tarjeta">
+
+                <h3>
+                    Noticias
+                </h3>
+
+                <p>
+                    Mantente informado sobre las
+                    novedades de COPSICORO.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         PIE DE PÁGINA
+    ========================== -->
+
+    <footer>
+
+        <p>
+            © 2026 COPSICORO - Colegio de Psicólogos de El Oro
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>

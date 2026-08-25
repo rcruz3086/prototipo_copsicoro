@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>COPSICORO - Capacitaciones</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/capacitaciones.css') }}">
+</head>
+
+<body>
+
+    {% include 'navbar.html' %}
+
+
+    <!-- HERO -->
+
+    <section class="capacitaciones-hero">
+
+        <div class="capacitaciones-hero-content">
+
+            <span class="capacitaciones-label">
+                FORMACIÓN PROFESIONAL
+            </span>
+
+            <h1>
+                Capacitaciones y Educación
+                Continua
+            </h1>
+
+            <p>
+                Eleve su nivel profesional con nuestros programas
+                académicos de especialización en psicología clínica,
+                salud mental y terapias integrales con el aval del
+                Colegio de Psicólogos de El Oro.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTENIDO -->
+
+    <main class="capacitaciones-main">
+
+        <div class="capacitaciones-container">
+
+
+            <!-- FILTROS -->
+
+            <div class="capacitaciones-filtros">
+
+                <button class="filtro active">
+                    Todos
+                </button>
+
+                <button class="filtro">
+                    Psicología Clínica
+                </button>
+
+                <button class="filtro">
+                    Terapia de Pareja
+                </button>
+
+                <button class="filtro">
+                    Neuropsicología
+                </button>
+
+                <button class="filtro">
+                    Ética y Leyes
+                </button>
+
+                <button class="filtro">
+                    Talleres Prácticos
+                </button>
+
+            </div>
+
+
+            <!-- ENCABEZADO -->
+
+            <div class="capacitaciones-heading">
+
+                <div>
+
+                    <h2>
+                        Programas Disponibles
+                    </h2>
+
+                    <p>
+                        Explore nuestro catálogo de cursos certificados
+                        y reserve su cupo en línea.
+                    </p>
+
+                </div>
+
+                <span class="programas-activos">
+                    6 Programas Activos
+                </span>
+
+            </div>
+
+
+            <!-- PROGRAMAS -->
+
+            <section class="programas-grid">
+
+
+                <!-- PROGRAMA 1 -->
+
+                <article class="programa-card">
+
+                    <div class="programa-imagen">
+                        <img src="{{ url_for('static', filename='img/capacitacion-1.jpg') }}"
+                             alt="Evaluación Psicológica Integral">
+                    </div>
+
+                    <div class="programa-contenido">
+
+                        <div class="programa-meta">
+
+                            <span class="categoria">
+                                Psicología Clínica
+                            </span>
+
+                            <span class="modalidad online">
+                                Online
+                            </span>
+
+                        </div>
+
+                        <h3>
+                            Evaluación Psicológica Integral y
+                            Diagnóstico Clínico
+                        </h3>
+
+                        <div class="programa-info">
+                            <span>◷ Inicia 15 de Mayo, 2026</span>
+                            <span>◷ 7 semanas (120 horas académicas)</span>
+                            <span>◉ Facilitador: Dra. Carmen Beltrán</span>
+                        </div>
+
+                        <div class="programa-acciones">
+
+                            <a href="#" class="btn-inscribirse">
+                                Inscribirse Ahora
+                            </a>
+
+                            <a href="#" class="btn-detalles">
+                                Detalles
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROGRAMA 2 -->
+
+                <article class="programa-card">
+
+                    <div class="programa-imagen">
+                        <img src="{{ url_for('static', filename='img/capacitacion-2.jpg') }}"
+                             alt="Intervención de Pareja">
+                    </div>
+
+                    <div class="programa-contenido">
+
+                        <div class="programa-meta">
+
+                            <span class="categoria">
+                                Terapia de Pareja
+                            </span>
+
+                            <span class="modalidad presencial">
+                                Presencial
+                            </span>
+
+                        </div>
+
+                        <h3>
+                            Intervención de Pareja bajo el Enfoque
+                            Cognitivo-Conductual
+                        </h3>
+
+                        <div class="programa-info">
+                            <span>◷ Inicia 22 de Abril, 2026</span>
+                            <span>◷ 6 semanas (100 horas académicas)</span>
+                            <span>◉ Facilitador: Ps. Cl. Roberto Moreno</span>
+                        </div>
+
+                        <div class="programa-acciones">
+
+                            <a href="#" class="btn-inscribirse">
+                                Inscribirse Ahora
+                            </a>
+
+                            <a href="#" class="btn-detalles">
+                                Detalles
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROGRAMA 3 -->
+
+                <article class="programa-card">
+
+                    <div class="programa-imagen">
+                        <img src="{{ url_for('static', filename='img/capacitacion-3.jpg') }}"
+                             alt="Neuropsicología Clínica">
+                    </div>
+
+                    <div class="programa-contenido">
+
+                        <div class="programa-meta">
+
+                            <span class="categoria">
+                                Neuropsicología
+                            </span>
+
+                            <span class="modalidad online">
+                                Online
+                            </span>
+
+                        </div>
+
+                        <h3>
+                            Introducción a la Neuropsicología Clínica
+                            e Infantil
+                        </h3>
+
+                        <div class="programa-info">
+                            <span>◷ Inicia 05 de Mayo, 2026</span>
+                            <span>◷ 10 semanas (160 horas académicas)</span>
+                            <span>◉ Facilitador: Dra. Carmen Beltrán</span>
+                        </div>
+
+                        <div class="programa-acciones">
+
+                            <a href="#" class="btn-inscribirse">
+                                Inscribirse Ahora
+                            </a>
+
+                            <a href="#" class="btn-detalles">
+                                Detalles
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROGRAMA 4 -->
+
+                <article class="programa-card">
+
+                    <div class="programa-imagen">
+                        <img src="{{ url_for('static', filename='img/capacitacion-4.jpg') }}"
+                             alt="Ética y Marco Legal">
+                    </div>
+
+                    <div class="programa-contenido">
+
+                        <div class="programa-meta">
+
+                            <span class="categoria">
+                                Ética y Leyes
+                            </span>
+
+                            <span class="modalidad online">
+                                Online
+                            </span>
+
+                        </div>
+
+                        <h3>
+                            Ética y Marco Legal en el Ejercicio
+                            Psicológico Ecuatoriano
+                        </h3>
+
+                        <div class="programa-info">
+                            <span>◷ Inicia 18 de Mayo, 2026</span>
+                            <span>◷ 4 semanas (80 horas académicas)</span>
+                            <span>◉ Facilitador: Ps. Cl. Diego Armijos</span>
+                        </div>
+
+                        <div class="programa-acciones">
+
+                            <a href="#" class="btn-inscribirse">
+                                Inscribirse Ahora
+                            </a>
+
+                            <a href="#" class="btn-detalles">
+                                Detalles
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROGRAMA 5 -->
+
+                <article class="programa-card">
+
+                    <div class="programa-imagen">
+                        <img src="{{ url_for('static', filename='img/capacitacion-5.jpg') }}"
+                             alt="Primeros Auxilios Psicológicos">
+                    </div>
+
+                    <div class="programa-contenido">
+
+                        <div class="programa-meta">
+
+                            <span class="categoria">
+                                Intervención
+                            </span>
+
+                            <span class="modalidad presencial">
+                                Presencial
+                            </span>
+
+                        </div>
+
+                        <h3>
+                            Primeros Auxilios Psicológicos e
+                            Intervención en Crisis
+                        </h3>
+
+                        <div class="programa-info">
+                            <span>◷ Inicia 02 de Junio, 2026</span>
+                            <span>◷ 3 semanas (40 horas académicas)</span>
+                            <span>◉ Facilitador: Ps. Cl. Estefanía Velazco</span>
+                        </div>
+
+                        <div class="programa-acciones">
+
+                            <a href="#" class="btn-inscribirse">
+                                Inscribirse Ahora
+                            </a>
+
+                            <a href="#" class="btn-detalles">
+                                Detalles
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROGRAMA 6 -->
+
+                <article class="programa-card">
+
+                    <div class="programa-imagen">
+                        <img src="{{ url_for('static', filename='img/capacitacion-6.jpg') }}"
+                             alt="Terapia de Juego">
+                    </div>
+
+                    <div class="programa-contenido">
+
+                        <div class="programa-meta">
+
+                            <span class="categoria">
+                                Psicología Infantil
+                            </span>
+
+                            <span class="modalidad online">
+                                Online
+                            </span>
+
+                        </div>
+
+                        <h3>
+                            Terapia de Juego Aplicada a la Clínica
+                            Infantil y de la Adolescencia
+                        </h3>
+
+                        <div class="programa-info">
+                            <span>◷ Inicia 12 de Junio, 2026</span>
+                            <span>◷ 8 semanas (100 horas académicas)</span>
+                            <span>◉ Facilitador: Ps. Cl. María Losada</span>
+                        </div>
+
+                        <div class="programa-acciones">
+
+                            <a href="#" class="btn-inscribirse">
+                                Inscribirse Ahora
+                            </a>
+
+                            <a href="#" class="btn-detalles">
+                                Detalles
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            © 2026 COPSICORO - Colegio de Psicólogos de El Oro
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

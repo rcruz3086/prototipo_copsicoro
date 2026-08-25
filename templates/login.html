@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>COPSICORO - Inicio de sesión</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+
+<body class="login-page">
+
+
+    <!-- =========================================
+         PANEL IZQUIERDO
+    ========================================== -->
+
+    <section class="login-welcome">
+
+
+        <!-- Círculos decorativos -->
+
+        <div class="decor-circle circle-top"></div>
+
+        <div class="decor-circle circle-bottom"></div>
+
+
+        <div class="welcome-content">
+
+
+            <!-- Ilustración de colegiados -->
+
+            <div class="people-illustration">
+
+                <div class="person person-large"></div>
+
+                <div class="person person-small person-one"></div>
+
+                <div class="person person-small person-two"></div>
+
+                <div class="person person-small person-three"></div>
+
+                <div class="person person-small person-four"></div>
+
+                <div class="person person-small person-five"></div>
+
+                <div class="people-base"></div>
+
+            </div>
+
+
+            <!-- Título -->
+
+            <h1>
+                Bienvenido al portal<br>
+                de colegiados
+            </h1>
+
+
+            <p class="welcome-description">
+
+                Accede a todos los servicios, trámites y recursos
+                del Colegio Psicólogos de El Oro
+
+            </p>
+
+
+            <!-- =================================
+                 TARJETAS
+            ================================== -->
+
+            <div class="welcome-cards">
+
+
+                <div class="welcome-card">
+
+                    <div class="card-icon">
+                        ▣
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Gestión de trámites
+                        </strong>
+
+                        <span>
+                            Colegiación, certificados y más
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="welcome-card">
+
+                    <div class="card-icon">
+                        🎓
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Formación continua
+                        </strong>
+
+                        <span>
+                            Cursos, jornadas y congresos
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="welcome-card">
+
+                    <div class="card-icon">
+                        ▤
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Actualidad y recursos
+                        </strong>
+
+                        <span>
+                            Noticias, publicaciones y documentos
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         PANEL DERECHO
+    ========================================== -->
+
+    <section class="login-panel">
+
+
+        <div class="login-content">
+
+
+            <!-- Logo -->
+
+            <div class="login-brand">
+
+                <div class="brand-icon">
+                    ♟
+                </div>
+
+                <div class="brand-text">
+
+                    <span>
+                        COLEGIO DE PSICÓLOGOS DE EL ORO
+                    </span>
+
+                    <strong>
+                        COPSICORO
+                    </strong>
+
+                    
+
+                </div>
+
+            </div>
+
+
+            <!-- Título -->
+
+            <h2>
+                Iniciar sesión
+            </h2>
+
+
+            <p class="login-description">
+                Ingresa con tu cédula y contraseña
+            </p>
+
+
+            <!-- =================================
+                 FORMULARIO
+            ================================== -->
+
+            {% if mensaje %}
+    <div class="login-message {{ tipo_mensaje }}">
+        {{ mensaje }}
+    </div>
+{% endif %}
+
+<form method="POST" action="{{ url_for('login') }}">
+
+                <!-- Cédula -->
+
+                <div class="login-field">
+
+                    <label for="cedula">
+                        NÚMERO DE CÉDULA
+                    </label>
+
+                    <input
+                        type="text"
+                        id="cedula"
+                        name="cedula"
+                        placeholder="Ej. 1-0234-0567"
+                    >
+
+                </div>
+
+
+
+                <!-- Contraseña -->
+
+                <div class="login-field">
+
+                    <label for="password">
+                        CONTRASEÑA
+                    </label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="••••••••"
+                    >
+
+                </div>
+
+
+
+                <!-- Opciones -->
+
+                <div class="login-options">
+
+                    <label class="remember">
+
+                        <input
+                            type="checkbox"
+                            name="remember"
+                        >
+
+                        <span>
+                            Recordarme
+                        </span>
+
+                    </label>
+
+
+                    <a href="#">
+                        ¿Olvidaste tu contraseña?
+                    </a>
+
+                </div>
+
+
+
+                <!-- Botón -->
+
+                <button
+                    type="submit"
+                    class="login-submit">
+
+                    Acceder al portal
+
+                </button>
+
+
+            </form>
+
+
+            <!-- Registro -->
+
+            <div class="register-section">
+
+                <p>
+                    ¿Eres nuevo colegiado?
+                </p>
+
+                <a href="#" class="register-button">
+                    Solicitar registro de colegiado
+                </a>
+
+            </div>
+
+
+            <!-- Ayuda -->
+
+            <p class="login-help">
+
+                ¿Necesitas ayuda?
+                <a href="#">
+                    Contáctanos
+                </a>
+                o visita la sede electrónica.
+
+            </p>
+
+
+            <!-- Privacidad -->
+
+            <p class="privacy">
+
+                Al acceder aceptas nuestra
+                <a href="#">
+                    política de privacidad.
+                </a>
+
+            </p>
+
+
+            <!-- Regresar -->
+
+            <a href="/" class="back-home-login">
+                ← Volver al inicio
+            </a>
+
+
+        </div>
+
+
+    </section>
+
+
+</body>
+
+</html>

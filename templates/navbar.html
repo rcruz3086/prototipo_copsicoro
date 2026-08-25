@@ -1,0 +1,113 @@
+<!-- =========================================
+     BARRA SUPERIOR
+========================================== -->
+
+<div class="top-bar">
+
+    <span>
+        📍 Machala, El Oro - Ecuador
+    </span>
+
+    <span>
+        ✉ info@copsicoro.org.ec
+        &nbsp;&nbsp;&nbsp;
+        ☎ 07 2920 165
+    </span>
+
+</div>
+
+
+<!-- =========================================
+     NAVEGACIÓN PRINCIPAL
+========================================== -->
+
+<header>
+
+    <nav class="navbar">
+
+
+        <!-- LOGO -->
+
+        <div class="logo-area">
+
+    <img src="{{ url_for('static', filename='img/logo-copsicoro.png') }}"
+         alt="COPSICORO - Colegio de Psicólogos de El Oro"
+         class="logo-img">
+
+
+
+
+        <!-- MENÚ -->
+
+        <div class="menu">
+
+    <a href="/">
+        Inicio
+    </a>
+
+    <a href="/nosotros">
+        Nosotros
+    </a>
+
+    <div class="menu-dropdown">
+
+        <span class="dropdown-title">
+            Especialidades
+            <span class="dropdown-arrow">▾</span>
+        </span>
+
+        <div class="submenu">
+
+            <a href="/servicios/psicologia-clinica">
+                Psicología Clínica
+            </a>
+
+            <a href="/servicios/psicologia-educativa">
+                Psicología Educativa
+            </a>
+
+            <a href="/servicios/psicologia-laboral">
+                Psicología Laboral
+            </a>
+
+            <a href="/servicios/psicologia-deportiva">
+                Psicología Deportiva
+            </a>
+
+            <a href="/servicios/psicorehabilitacion">
+                Psicorehabilitación
+            </a>
+
+        </div>
+
+    </div>
+
+    <a href="/noticias-eventos">
+    Noticias y Eventos
+</a>
+
+    <a href="/capacitaciones">
+    Capacitaciones
+</a>
+
+    <span class="disabled">
+        Documentos
+    </span>
+
+    <span class="disabled">
+        Galería
+    </span>
+
+    <span class="disabled">
+        Contacto
+    </span>
+
+    <a href="/login" class="btn-login">
+        🔒 Iniciar Sesión
+    </a>
+
+</div>
+
+    </nav>
+
+</header>

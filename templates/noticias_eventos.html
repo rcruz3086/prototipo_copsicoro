@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>COPSICORO - Noticias y Eventos</title>
+
+    <!-- CSS GENERAL DEL SITIO -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+    <!-- CSS EXCLUSIVO DE NOTICIAS Y EVENTOS -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/noticias_eventos.css') }}">
+
+</head>
+
+
+<body>
+
+    <!-- =========================================
+         BARRA DE NAVEGACIÓN
+    ========================================== -->
+
+    {% include 'navbar.html' %}
+
+
+    <!-- =========================================
+         HERO
+    ========================================== -->
+
+    <section class="news-events-hero">
+
+        <div class="news-events-hero-content">
+
+            <div class="breadcrumb">
+                Inicio &nbsp;›&nbsp; Noticias y Eventos
+            </div>
+
+            <h1>
+                Noticias y Eventos
+            </h1>
+
+            <p>
+                Mantente informado sobre las novedades,
+                actividades y acontecimientos del Colegio
+                de Psicólogos de El Oro.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         CONTENIDO PRINCIPAL
+    ========================================== -->
+
+    <main class="news-events-section">
+
+        <div class="news-events-container">
+
+
+            <!-- =====================================
+                 NOTICIAS
+            ====================================== -->
+
+            <section class="news-section">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="section-label">
+                            ACTUALIDAD
+                        </span>
+
+                        <h2>
+                            Últimas Noticias
+                        </h2>
+
+                    </div>
+
+                    <a href="#" class="view-all">
+                        Ver todas →
+                    </a>
+
+                </div>
+
+
+                <div class="news-grid">
+
+
+                    <!-- NOTICIA 1 -->
+
+                    <article class="news-card">
+
+                        <div class="news-image">
+
+    <img src="{{ url_for('static', filename='img/noticias/noticia-1.jpg') }}"
+         alt="COPSICORO fortalece sus actividades institucionales">
+
+    <div class="news-category">
+        Institucional
+    </div>
+
+</div>
+
+                        <div class="news-content">
+
+                            <span class="news-date">
+                                15 Agosto 2026
+                            </span>
+
+                            <h3>
+                                COPSICORO fortalece sus actividades
+                                institucionales
+                            </h3>
+
+                            <p>
+                                Conoce las principales novedades y
+                                actividades desarrolladas por el
+                                Colegio de Psicólogos de El Oro.
+                            </p>
+
+                            <a href="#" class="news-link">
+                                Leer noticia →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- NOTICIA 2 -->
+
+                    <article class="news-card">
+
+                        <div class="news-image">
+
+    <img src="{{ url_for('static', filename='img/noticias/noticia-2.jpg') }}"
+         alt="Nuevas actividades de formación profesional">
+
+    <div class="news-category">
+        Capacitación
+    </div>
+
+</div>
+
+                        <div class="news-content">
+
+                            <span class="news-date">
+                                10 Agosto 2026
+                            </span>
+
+                            <h3>
+                                Nuevas actividades de formación
+                                profesional
+                            </h3>
+
+                            <p>
+                                Información sobre las actividades
+                                académicas y de actualización para
+                                los profesionales colegiados.
+                            </p>
+
+                            <a href="#" class="news-link">
+                                Leer noticia →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- NOTICIA 3 -->
+
+                    <article class="news-card">
+
+                        <div class="news-image">
+
+    <img src="{{ url_for('static', filename='img/noticias/noticia-3.jpg') }}"
+         alt="COPSICORO promueve el bienestar psicológico">
+
+    <div class="news-category">
+        Comunidad
+    </div>
+
+</div>
+
+                        <div class="news-content">
+
+                            <span class="news-date">
+                                05 Agosto 2026
+                            </span>
+
+                            <h3>
+                                COPSICORO promueve el bienestar
+                                psicológico
+                            </h3>
+
+                            <p>
+                                Conoce las iniciativas orientadas a
+                                promover la salud mental y el bienestar
+                                en la comunidad.
+                            </p>
+
+                            <a href="#" class="news-link">
+                                Leer noticia →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =====================================
+                 EVENTOS
+            ====================================== -->
+
+            <section class="events-section">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="section-label">
+                            AGENDA
+                        </span>
+
+                        <h2>
+                            Próximos Eventos
+                        </h2>
+
+                    </div>
+
+                    <a href="#" class="view-all">
+                        Ver calendario →
+                    </a>
+
+                </div>
+
+
+                <div class="events-list">
+
+
+                    <!-- EVENTO 1 -->
+
+                    <article class="event-card">
+
+                        <div class="event-date">
+
+                            <strong>
+                                25
+                            </strong>
+
+                            <span>
+                                AGO
+                            </span>
+
+                        </div>
+
+
+                        <div class="event-info">
+
+                            <span class="event-type">
+                                CAPACITACIÓN
+                            </span>
+
+                            <h3>
+                                Jornada de actualización profesional
+                            </h3>
+
+                            <p>
+                                Actividad dirigida a profesionales
+                                del área de psicología.
+                            </p>
+
+                            <div class="event-details">
+
+                                <span>
+                                    🕐 09:00
+                                </span>
+
+                                <span>
+                                    📍 Machala, El Oro
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <a href="#" class="event-button">
+                            Ver evento
+                        </a>
+
+                    </article>
+
+
+
+                    <!-- EVENTO 2 -->
+
+                    <article class="event-card">
+
+                        <div class="event-date">
+
+                            <strong>
+                                30
+                            </strong>
+
+                            <span>
+                                AGO
+                            </span>
+
+                        </div>
+
+
+                        <div class="event-info">
+
+                            <span class="event-type">
+                                CONFERENCIA
+                            </span>
+
+                            <h3>
+                                Conferencia sobre salud mental
+                            </h3>
+
+                            <p>
+                                Espacio de encuentro y actualización
+                                para profesionales y estudiantes.
+                            </p>
+
+                            <div class="event-details">
+
+                                <span>
+                                    🕐 15:00
+                                </span>
+
+                                <span>
+                                    📍 Machala, El Oro
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <a href="#" class="event-button">
+                            Ver evento
+                        </a>
+
+                    </article>
+
+
+
+                    <!-- EVENTO 3 -->
+
+                    <article class="event-card">
+
+                        <div class="event-date">
+
+                            <strong>
+                                05
+                            </strong>
+
+                            <span>
+                                SEP
+                            </span>
+
+                        </div>
+
+
+                        <div class="event-info">
+
+                            <span class="event-type">
+                                CONGRESO
+                            </span>
+
+                            <h3>
+                                Encuentro de profesionales de
+                                la psicología
+                            </h3>
+
+                            <p>
+                                Actividad académica orientada al
+                                intercambio de conocimientos.
+                            </p>
+
+                            <div class="event-details">
+
+                                <span>
+                                    🕐 08:30
+                                </span>
+
+                                <span>
+                                    📍 Machala, El Oro
+                                </span>
+
+                            </div>
+
+                        </div>
+
+
+                        <a href="#" class="event-button">
+                            Ver evento
+                        </a>
+
+                    </article>
+
+
+                </div>
+
+            </section>
+
+
+        </div>
+
+    </main>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer>
+
+        <p>
+            © 2026 COPSICORO - Colegio de Psicólogos de El Oro
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
